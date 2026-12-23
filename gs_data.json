@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 06:59:34",
+  "updated": "2026-12-23 14:47:29",
   "oi": {
     "date": "2026-12-18",
     "limit_month": "202701",
@@ -53,31 +53,15 @@
     }
   },
   "vol": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "gs": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "product": "NK225E",
         "contract": "NIKKEI 225 OOP P2701-60000",
         "type": "PUT",
         "strike": 60000,
-        "volume": 600
-      },
-      {
-        "date": "2026-12-22",
-        "product": "NK225E",
-        "contract": "NIKKEI 225 OOP C2701-62000",
-        "type": "CALL",
-        "strike": 62000,
         "volume": 100
-      },
-      {
-        "date": "2026-12-22",
-        "product": "NK225E",
-        "contract": "NIKKEI 225 OOP C2701-61000",
-        "type": "CALL",
-        "strike": 61000,
-        "volume": 150
       }
     ]
   },
